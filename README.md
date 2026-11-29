@@ -33,6 +33,9 @@ Embedded routes emit `liora-embed-height` postMessages validated against `event.
 
 Decision tools like [Cara ou coroa](https://lioratools.com/pt/cara-ou-coroa) utilize `window.crypto.getRandomValues()` to generate unbiased outcomes directly in tab memory. The complete `getFairCoinFlip()` function can be found in the source code.
 
+## 4. Technical Guides & Articles
+https://dev.to/ryoma_c4a504ce1f3301cc1c7/prozentrechnung-direkt-im-browser-ohne-tracking-deterministisches-komma-punkt-parsing-in-chd
+
 ## License
 
 MIT License — free to use, inspect, and embed.
