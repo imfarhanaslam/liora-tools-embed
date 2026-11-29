@@ -33,9 +33,27 @@ Embedded routes emit `liora-embed-height` postMessages validated against `event.
 
 Decision tools like [Cara ou coroa](https://lioratools.com/pt/cara-ou-coroa) utilize `window.crypto.getRandomValues()` to generate unbiased outcomes directly in tab memory. The complete `getFairCoinFlip()` function can be found in the source code.
 
-## 4. Technical Guides & Articles
-https://dev.to/ryoma_c4a504ce1f3301cc1c7/prozentrechnung-direkt-im-browser-ohne-tracking-deterministisches-komma-punkt-parsing-in-chd
-https://libra-tools.hashnode.dev/c-mo-convertir-may-sculas-a-min-sculas-respetando-la-e-e-las-tildes-y-los-ap-strofos-directamente-en-el-navegador
+## Client-Side PDF Utilities (Zero Server Uploads)
+
+All PDF merging, compression, and format conversions run locally in browser memory via `pdf-lib` and `pdf.js`—files never leave the user's device:
+
+### Spanish PDF Suite (`/es/`)
+* **Merge PDF:** [Unir PDF](https://lioratools.com) (`/embed/es/unir-pdf`)
+* **Compress PDF:** [Compresor de PDF](https://lioratools.com) (`/embed/es/compresor-de-pdf`)
+* **JPG to PDF:** [JPG a PDF](https://lioratools.com) (`/embed/es/jpg-a-pdf`)
+* **PDF to Word:** [PDF a Word](https://lioratools.com) (`/embed/es/pdf-a-word`)
+
+### Portuguese PDF Suite (`/pt/`)
+* **Merge PDF:** [Unir PDF](https://lioratools.com) (`/embed/pt/unir-pdf`)
+* **Compress PDF:** [Compressor de PDF](https://lioratools.com) (`/embed/pt/compressor-de-pdf`)
+* **JPG to PDF:** [JPG para PDF](https://lioratools.com) (`/embed/pt/jpg-para-pdf`)
+* **PDF to Word:** [PDF para Word](https://lioratools.com) (`/embed/pt/pdf-para-word`)
+
+## Technical Guides & Articles
+* **Spanish Client-Side PDF Guide (Medium):** [Cómo unir, comprimir y convertir archivos PDF en el navegador](https://medium.com/@ryoma19/c%C3%B3mo-unir-comprimir-y-convertir-archivos-pdf-directamente-en-el-navegador-sin-subir-documentos-6bd86fed81ee?sharedUserId=ryoma19)
+* **Portuguese Client-Side PDF Guide (TabNews / DEV.to):** [Como unir, comprimir e converter arquivos PDF 100% no navegador](https://www.tabnews.com.br/imfarhan/como-unir-comprimir-e-converter-arquivos-pdf-100-por-cento-no-navegador-sem-enviar-documentos-confidenciais-para-servidores)
+* **German Percentage Parser Guide (DEV.to):** [Prozentrechnung direkt im Browser ohne Tracking: Deterministisches Komma- & Punkt-Parsing in JavaScript](https://dev.to/ryoma_c4a504ce1f3301cc1c7/prozentrechnung-direkt-im-browser-ohne-tracking-deterministisches-komma-punkt-parsing-in-chd)
+* **Spanish Text Casing Guide (Hashnode):** [Cómo convertir mayúsculas a minúsculas respetando la eñe, las tildes y los apóstrofos directamente en el navegador](https://libra-tools.hashnode.dev/c-mo-convertir-may-sculas-a-min-sculas-respetando-la-e-e-las-tildes-y-los-ap-strofos-directamente-en-el-navegador)
 
 
 ## License
