@@ -35,6 +35,8 @@ Decision tools like [Cara ou coroa](https://lioratools.com/pt/cara-ou-coroa) uti
 
 ## 4. Technical Guides & Articles
 https://dev.to/ryoma_c4a504ce1f3301cc1c7/prozentrechnung-direkt-im-browser-ohne-tracking-deterministisches-komma-punkt-parsing-in-chd
+https://libra-tools.hashnode.dev/c-mo-convertir-may-sculas-a-min-sculas-respetando-la-e-e-las-tildes-y-los-ap-strofos-directamente-en-el-navegador
+
 
 ## License
 
