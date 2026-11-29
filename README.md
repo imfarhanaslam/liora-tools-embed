@@ -8,6 +8,7 @@ Open-source reference patterns and lightweight client-side utilities powering [L
 * **Portuguese Percentage Calculator:** [Calculadora de porcentagem](https://lioratools.com/pt/calculadora-de-porcentagem)
 * **Spanish Case Converter:** [Cambiar mayúsculas a minúsculas](https://lioratools.com/es/cambiar-mayusculas-a-minusculas)
 * **Portuguese Coin Flipper:** [Cara ou coroa](https://lioratools.com/pt/cara-ou-coroa)
+* **Japanese Date Calculator:** [nissu keisan](https://www.lioratools.com/ja/nissu-keisan)
 
 ---
 
