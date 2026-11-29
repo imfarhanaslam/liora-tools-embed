@@ -53,7 +53,7 @@ All PDF merging, compression, and format conversions run locally in browser memo
 * **Spanish Client-Side PDF Guide (Medium):** [Cómo unir, comprimir y convertir archivos PDF en el navegador](https://medium.com/@ryoma19/c%C3%B3mo-unir-comprimir-y-convertir-archivos-pdf-directamente-en-el-navegador-sin-subir-documentos-6bd86fed81ee?sharedUserId=ryoma19)
 * **Portuguese Client-Side PDF Guide (TabNews / DEV.to):** [Como unir, comprimir e converter arquivos PDF 100% no navegador](https://www.tabnews.com.br/imfarhan/como-unir-comprimir-e-converter-arquivos-pdf-100-por-cento-no-navegador-sem-enviar-documentos-confidenciais-para-servidores)
 * **German Percentage Parser Guide (DEV.to):** [Prozentrechnung direkt im Browser ohne Tracking: Deterministisches Komma- & Punkt-Parsing in JavaScript](https://dev.to/ryoma_c4a504ce1f3301cc1c7/prozentrechnung-direkt-im-browser-ohne-tracking-deterministisches-komma-punkt-parsing-in-chd)
-* **Spanish Text Casing Guide (Hashnode):** [Cómo convertir mayúsculas a minúsculas respetando la eñe, las tildes y los apóstrofos directamente en el navegador](https://libra-tools.hashnode.dev/c-mo-convertir-may-sculas-a-min-sculas-respetando-la-e-e-las-tildes-y-los-ap-strofos-directamente-en-el-navegador)
+* **Spanish Text Casing Guide (Hashnode):** [Cómo convertir mayúsculas a minúsculas respetando la eñe, las tildes y los apóstrofos directamente en el navegador]([https://libra-tools.hashnode.dev/c-mo-convertir-may-sculas-a-min-sculas-respetando-la-e-e-las-tildes-y-los-ap-strofos-directamente-en-el-navegador](https://liora-tools.hashnode.dev/c-mo-convertir-may-sculas-a-min-sculas-respetando-la-e-e-las-tildes-y-los-ap-strofos-directamente-en-el-navegador))
 
 
 ## License
