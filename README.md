@@ -61,6 +61,8 @@ All PDF merging, compression, and format conversions run locally in browser memo
 * **German Percentage Parser Guide (DEV.to):** [Prozentrechnung direkt im Browser ohne Tracking: Deterministisches Komma- & Punkt-Parsing in JavaScript](https://dev.to/ryoma_c4a504ce1f3301cc1c7/prozentrechnung-direkt-im-browser-ohne-tracking-deterministisches-komma-punkt-parsing-in-chd)
 * **Spanish Text Casing Guide (Hashnode):** [Cómo convertir mayúsculas a minúsculas respetando la eñe, las tildes y los apóstrofos directamente en el navegador](https://liora-tools.hashnode.dev/c-mo-convertir-may-sculas-a-min-sculas-respetando-la-e-e-las-tildes-y-los-ap-strofos-directamente-en-el-navegador)
 * **French Currency Converter (EUR/USD):** [Euro dollar : convertisseur monnaie](https://dev.to/ryoma_c4a504ce1f3301cc1c7/convertisseur-monnaie-euro-dollar-eurusd-100-cote-client-avec-taux-de-reference-des-banques-58gp)
+* **Spanish Aguinaldo Calculator Guide (Medium):** [Cómo calcular tu aguinaldo en segundos desde el navegador (sin subir datos de tu sueldo)](https://medium.com/@ryoma19/c%C3%B3mo-calcular-tu-aguinaldo-en-segundos-desde-el-navegador-sin-subir-datos-de-tu-sueldo-5dd5a78d7dd9)
+
 
 
 
