@@ -10,10 +10,10 @@ Open-source reference patterns and lightweight client-side utilities powering [L
 * **Portuguese Coin Flipper:** [Cara ou coroa](https://lioratools.com/pt/cara-ou-coroa)
 * **Japanese Date Calculator:** [nissu keisan](https://www.lioratools.com/ja/nissu-keisan)
 * **French Currency Converter (EUR/USD):** [Euro dollar : convertisseur monnaie](https://www.lioratools.com/fr/convertisseur-monnaie) (`/embed/fr/convertisseur-monnaie`)
-* **Spanish Christmas Bonus Calculator:** [Calculadora de aguinaldo](https://lioratools.com) (`/embed/es/calculadora-de-aguinaldo`)
-* **Spanish Date Counter:** [Contador de días](https://lioratools.com) (`/embed/es/contador-de-dias`)
-* **Spanish Currency Exchange Rate:** [Tipo de cambio dólar a peso](https://lioratools.com) (`/embed/es/tipo-de-cambio`)
-* **Portuguese Currency Converter:** [Conversor de moedas](https://lioratools.com) (`/embed/pt/conversor-de-moedas`)
+* **Spanish Christmas Bonus Calculator:** [Calculadora de aguinaldo](https://lioratools.com/es/calculadora-de-aguinaldo) (`/embed/es/calculadora-de-aguinaldo`)
+* **Spanish Date Counter:** [Contador de días](https://lioratools.com/es/contador-de-dias) (`/embed/es/contador-de-dias`)
+* **Spanish Currency Exchange Rate:** [Tipo de cambio dólar a peso](https://lioratools.com/es/tipo-de-cambio) (`/embed/es/tipo-de-cambio`)
+* **Portuguese Currency Converter:** [Conversor de moedas](https://lioratools.com/pt/conversor-de-moedas) (`/embed/pt/conversor-de-moedas`)
 
 
 ---
