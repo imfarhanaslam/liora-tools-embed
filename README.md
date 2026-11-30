@@ -9,6 +9,7 @@ Open-source reference patterns and lightweight client-side utilities powering [L
 * **Spanish Case Converter:** [Cambiar mayúsculas a minúsculas](https://lioratools.com/es/cambiar-mayusculas-a-minusculas)
 * **Portuguese Coin Flipper:** [Cara ou coroa](https://lioratools.com/pt/cara-ou-coroa)
 * **Japanese Date Calculator:** [nissu keisan](https://www.lioratools.com/ja/nissu-keisan)
+* **French Currency Converter (EUR/USD):** [Euro dollar : convertisseur monnaie](https://www.lioratools.com/fr/convertisseur-monnaie) (`/embed/fr/convertisseur-monnaie`)
 
 ---
 
@@ -54,6 +55,8 @@ All PDF merging, compression, and format conversions run locally in browser memo
 * **Portuguese Client-Side PDF Guide (TabNews / DEV.to):** [Como unir, comprimir e converter arquivos PDF 100% no navegador](https://www.tabnews.com.br/imfarhan/como-unir-comprimir-e-converter-arquivos-pdf-100-por-cento-no-navegador-sem-enviar-documentos-confidenciais-para-servidores)
 * **German Percentage Parser Guide (DEV.to):** [Prozentrechnung direkt im Browser ohne Tracking: Deterministisches Komma- & Punkt-Parsing in JavaScript](https://dev.to/ryoma_c4a504ce1f3301cc1c7/prozentrechnung-direkt-im-browser-ohne-tracking-deterministisches-komma-punkt-parsing-in-chd)
 * **Spanish Text Casing Guide (Hashnode):** [Cómo convertir mayúsculas a minúsculas respetando la eñe, las tildes y los apóstrofos directamente en el navegador](https://liora-tools.hashnode.dev/c-mo-convertir-may-sculas-a-min-sculas-respetando-la-e-e-las-tildes-y-los-ap-strofos-directamente-en-el-navegador)
+* **French Currency Converter (EUR/USD):** [Euro dollar : convertisseur monnaie](https://dev.to/ryoma_c4a504ce1f3301cc1c7/convertisseur-monnaie-euro-dollar-eurusd-100-cote-client-avec-taux-de-reference-des-banques-58gp)
+
 
 
 ## License
