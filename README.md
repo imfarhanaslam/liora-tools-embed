@@ -1,6 +1,6 @@
 # Liora Tools — Free, Ad-Free Client-Side Web Utilities
 
-Open-source reference patterns and lightweight client-side utilities powering [Liora Tools](https://lioratools.com) — zero-backend browser tools running 100% locally in browser memory across 6 languages.
+Open-source reference patterns and lightweight client-side utilities powering Liora Tools across 7 languages (`en`, `es`, `pt`, `fr`, `de`, `tr`, `ja`).
 
 ## Live Localized Implementations
 * **German Percentage Calculator:** [Prozentrechner](https://lioratools.com/de/prozentrechner)
@@ -42,6 +42,11 @@ Decision tools like [Cara ou coroa](https://lioratools.com/pt/cara-ou-coroa) uti
 ## Client-Side PDF Utilities (Zero Server Uploads)
 
 All PDF merging, compression, and format conversions run locally in browser memory via `pdf-lib` and `pdf.js`—files never leave the user's device:
+
+### English Utilities Suite (`/en/`)
+* **English Tools Hub:** [Liora Tools in English](https://lioratools.com/en)
+* **PDF & Image Utilities:** Merge PDF, Compress PDF, JPG to PDF, PDF to Word, Remove Background, Word Counter, and Case Converter.
+
 
 ### Spanish PDF Suite (`/es/`)
 * **Merge PDF:** [Unir PDF](https://lioratools.com) (`/embed/es/unir-pdf`)
