@@ -1,6 +1,6 @@
 # Liora Tools — Free, Ad-Free Client-Side Web Utilities
 
-Open-source reference patterns and lightweight client-side utilities powering Liora Tools across 7 languages (`en`, `es`, `pt`, `fr`, `de`, `tr`, `ja`).
+Open-source reference patterns and lightweight client-side utilities powering [Liora Tools](https://www.lioratools.com) across 7 languages (`en`, `es`, `pt`, `fr`, `de`, `tr`, `ja`).
 
 ## Live Localized Implementations
 * **German Percentage Calculator:** [Prozentrechner](https://lioratools.com/de/prozentrechner)
